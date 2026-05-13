@@ -5,6 +5,10 @@
 import streamlit as st
 from datetime import datetime, timedelta
 
+#Page Configuration
+st.set_page_config(page_title = "Pregnancy EDD Calculator",
+                   page_icon = "logo.png")
+
 # -----------------------------------------------
 # App Title
 # -----------------------------------------------
